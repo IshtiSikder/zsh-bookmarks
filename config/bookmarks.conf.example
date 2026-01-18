@@ -1,0 +1,78 @@
+# =============================================================================
+# zsh-bookmarks Configuration
+# =============================================================================
+#
+# This file uses a simple shell DSL. Each line defines a bookmark.
+#
+# Available commands:
+#   bookmark <name> <url> [description]
+#   bookmark_chrome <name> <profile> <url> [description]
+#   bookmark_group <name> <bookmarks> [description]
+#
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# Simple Bookmarks (open in default browser)
+# -----------------------------------------------------------------------------
+
+bookmark chatgpt "https://chatgpt.com/" "OpenAI ChatGPT"
+bookmark claude "https://claude.ai/" "Anthropic Claude"
+bookmark github "https://github.com/" "GitHub"
+bookmark gmail "https://mail.google.com/" "Gmail"
+bookmark calendar "https://calendar.google.com/" "Google Calendar"
+bookmark drive "https://drive.google.com/" "Google Drive"
+
+# Social Media
+bookmark reddit "https://reddit.com/" "Reddit"
+bookmark youtube "https://youtube.com/" "YouTube"
+bookmark twitter "https://x.com/" "Twitter/X"
+
+# Development
+bookmark stackoverflow "https://stackoverflow.com/" "Stack Overflow"
+bookmark npm "https://npmjs.com/" "npm Registry"
+bookmark docs "https://devdocs.io/" "DevDocs"
+
+# -----------------------------------------------------------------------------
+# Chrome Profile Bookmarks
+# -----------------------------------------------------------------------------
+#
+# To find your Chrome profile names, run this command:
+#   ls ~/Library/Application\ Support/Google/Chrome/ | grep -E "^(Default|Profile)"
+#
+# Common profile names:
+#   - "Default"    (first/main profile)
+#   - "Profile 1"  (second profile)
+#   - "Profile 2"  (third profile)
+#   etc.
+#
+# Uncomment and customize these examples:
+
+# bookmark_chrome work_gmail "Profile 1" "https://mail.google.com/" "Work Gmail"
+# bookmark_chrome work_calendar "Profile 1" "https://calendar.google.com/" "Work Calendar"
+# bookmark_chrome personal_gmail "Default" "https://mail.google.com/" "Personal Gmail"
+
+# -----------------------------------------------------------------------------
+# Bookmark Groups (open multiple bookmarks at once)
+# -----------------------------------------------------------------------------
+#
+# Groups reference other bookmark names, separated by commas.
+# When you open a group, all its bookmarks open together.
+
+bookmark_group morning "gmail,calendar,github" "Morning routine"
+bookmark_group social "reddit,youtube,twitter" "Social media"
+bookmark_group ai "chatgpt,claude" "AI assistants"
+
+# -----------------------------------------------------------------------------
+# Add your own bookmarks below!
+# -----------------------------------------------------------------------------
+#
+# To add a bookmark:
+#   1. Choose a short name (no spaces, used to open it: zb mysite)
+#   2. Add the URL in quotes
+#   3. Optionally add a description in quotes
+#
+# Example - copy this line and customize it:
+# bookmark mysite "https://example.com/" "My favorite site"
+
+bookmark kauwa "https://imagesofoldhawaii.com/kauwa/" "just kauwa"
+
